@@ -1,0 +1,2 @@
+Welcome to the RideQuest wiki!
+We plan on using trello as our workflow handler. We will work from a main dev branch and always merge our work back to dev each day at 4pm. We are already split between front-end team (JS) and back-end (python), so we will stay in close contact when working between the MVC.
